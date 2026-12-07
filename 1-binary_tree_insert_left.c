@@ -17,10 +17,8 @@ binary_tree_t *binary_tree_insert_left(binary_tree_t *parent, int value)
 
 	new->left = parent->left;
 	new->parent = parent;
-	new->right = NULL;
 	new->n = value;
 	parent->left = new;
-	parent->right = NULL;
 
 	return (new);
 }
