@@ -1,7 +1,7 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_t - Write a function that creates a binary tree node
+ * binary_tree_node - Write a function that creates a binary tree node
  *
  * @parent: parent
  * @value: value
