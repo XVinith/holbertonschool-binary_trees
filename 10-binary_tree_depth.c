@@ -8,13 +8,8 @@
  */
 size_t binary_tree_depth(const binary_tree_t *tree)
 {
-	size_t parent;
-
-	if (!tree)
+	if (!tree || !tree->parent)
 		return (0);
 
-	parent = 0;
-	if (tree->parent != NULL)
-		parent = 1 + binary_tree_depth(tree->parent);
-	return (parent);
+	return (1 + binary_tree_depth(tree->parent));
 }
